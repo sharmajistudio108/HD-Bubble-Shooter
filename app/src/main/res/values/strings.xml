@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Bubble Pop</string>
+    <string name="home_tagline">AIM • BOUNCE • POP</string>
+    <string name="action_play_level">Play Level %1$d</string>
+    <string name="action_endless_arcade">Endless Arcade</string>
+    <string name="action_select_level">Levels</string>
+    <string name="action_high_scores">High Scores</string>
+    <string name="label_best_score">Best Score</string>
+    <string name="label_stars_earned">Stars Earned</string>
+    <string name="label_levels_cleared">Cleared</string>
+    <string name="label_sound">Sound</string>
+    <string name="label_haptics">Haptics</string>
+    <string name="label_symbols">Symbols</string>
+    <string name="cd_pause_game">Pause game</string>
+    <string name="cd_toggle_sound">Toggle sound effects</string>
+    <string name="cd_swap_bubbles">Swap current and next bubble</string>
+    <string name="cd_bomb_powerup">Activate Bomb Bubble</string>
+    <string name="cd_color_bomb_powerup">Activate Colour Bomber Bubble</string>
+    <string name="cd_rainbow_powerup">Activate Rainbow Wild Bubble</string>
+    <string name="cd_back">Back</string>
+    <string name="action_voice_transcribe">Voice Transcribe</string>
+    <string name="cd_voice_transcribe">Record audio to transcribe</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Pop",
+  "description": "Arcade bubble shooter puzzle game with levels, combo physics, power-ups, and cloud score & progress sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
